@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OmniFood | Premium Food Delivery</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Section 1: Header + Hero -->
+  <header class="hero" id="food-delivery">
+    <nav class="nav container">
+      <a href="#food-delivery"><img class="nav__logo" src="assets/omnifood logo.jpg" alt="OmniFood logo"></a>
+      <input class="nav__toggle sr-only" type="checkbox" id="nav-toggle" aria-label="Open menu">
+      <label class="nav__burger" for="nav-toggle"><span></span></label>
+      <ul class="nav__menu">
+        <li><a href="#food-delivery">Food Delivery</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#cities">Our Cities</a></li>
+        <li><a href="#signup">Sign-Up</a></li>
+      </ul>
+    </nav>
+    <div class="hero__content container">
+      <h1 class="hero__title">Goodbye junk food<br>Hello super healthy food</h1>
+      <div class="btn-group">
+        <a class="btn btn--primary" href="#signup">I'm Hungry</a>
+        <a class="btn btn--ghost" href="#how-it-works">Show me more</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 2: How It Works -->
+    <section class="section section--light" id="how-it-works">
+      <h2 class="sr-only">How it works</h2>
+      <span class="divider"></span>
+      <div class="how container">
+        <img class="how__phone" src="assets/phone.jpg" alt="OmniFood app on a phone" width="232" height="453">
+        <div>
+          <ol class="steps">
+            <li>Choose plan that fits best for your need and sign-up today</li>
+            <li>Pay for the plan and download the app</li>
+            <li>You are done start ordering!!</li>
+          </ol>
+          <div class="stores">
+            <a href="#"><img src="assets/google-play.jpg" alt="Get it on Google Play" width="146" height="51"></a>
+            <a href="#"><img src="assets/app-store.jpg" alt="Download on the App Store" width="144" height="51"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Cities -->
+    <section class="section" id="cities">
+      <div class="container">
+        <h2 class="section__title">We're currently in these cities</h2>
+        <div class="grid grid--4">
+          <article class="city">
+            <img class="city__image" src="assets/lisbon.jpg" alt="Lisbon landmark" width="245" height="161">
+            <h3 class="city__name">LISBON</h3>
+            <ul class="city__details">
+              <li class="icon-item icon-item--user">1600+ Happy Eaters</li>
+              <li class="icon-item icon-item--star">50+ Chefs</li>
+              <li class="icon-item icon-item--twitter"><a href="#">@omnifood_li</a></li>
+            </ul>
+          </article>
+          <article class="city">
+            <img class="city__image" src="assets/london.jpg" alt="London landmark" width="245" height="161">
+            <h3 class="city__name">LONDON</h3>
+            <ul class="city__details">
+              <li class="icon-item icon-item--user">1600+ Happy Eaters</li>
+              <li class="icon-item icon-item--star">50+ Chefs</li>
+              <li class="icon-item icon-item--twitter"><a href="#">@omnifood_ld</a></li>
+            </ul>
+          </article>
+          <article class="city">
+            <img class="city__image" src="assets/berlin.jpg" alt="Berlin landmark" width="245" height="161">
+            <h3 class="city__name">BERLIN</h3>
+            <ul class="city__details">
+              <li class="icon-item icon-item--user">1400+ Happy Eaters</li>
+              <li class="icon-item icon-item--star">70+ Chefs</li>
+              <li class="icon-item icon-item--twitter"><a href="#">@omnifood_br</a></li>
+            </ul>
+          </article>
+          <article class="city">
+            <img class="city__image" src="assets/san-francisco.jpg" alt="San-Francisco landmark" width="245" height="161">
+            <h3 class="city__name">SAN-FRANCISCO</h3>
+            <ul class="city__details">
+              <li class="icon-item icon-item--user">1800+ Happy Eaters</li>
+              <li class="icon-item icon-item--star">50+ Chefs</li>
+              <li class="icon-item icon-item--twitter"><a href="#">@omnifood_sf</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Testimonials -->
+    <section class="section testimonials">
+      <div class="container">
+        <h2 class="section__title">Our customer can't live without us</h2>
+        <div class="grid grid--3">
+          <figure class="testimonial">
+            <blockquote class="testimonial__text">Omnifood is just awesome! I just launched a startup which leaves me with no time for cooking, so Omnifood is a life-saver. Now that I got used to it, I couldn't live without my daily meals!</blockquote>
+            <figcaption class="testimonial__author">
+              <img src="assets/alberto.jpg" alt="" width="45" height="45">Alberto Duncan
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote class="testimonial__text">Inexpensive, healthy and great-tasting meals, delivered right to my home. We have lots of food delivery here in Lisbon, but no one comes even close to Omnifood. Me and my family are so in love!</blockquote>
+            <figcaption class="testimonial__author">
+              <img src="assets/joana.jpg" alt="" width="45" height="45">Joana Silva
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote class="testimonial__text">I was looking for a quick and easy food delivery service in San Francisco. I tried a lot of them and ended up with Omnifood. Best food delivery service in the Bay Area. Keep up the great work!</blockquote>
+            <figcaption class="testimonial__author">
+              <img src="assets/milton.jpg" alt="" width="45" height="45">Milton Chapman
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Pricing -->
+    <section class="section section--light" id="signup">
+      <div class="container">
+        <h2 class="section__title">Start eating healthy today</h2>
+        <div class="grid grid--3">
+          <article class="plan">
+            <div class="plan__head">
+              <h3 class="plan__name">PREMIUM</h3>
+              <p class="plan__price">$399 <span>/ month</span></p>
+              <p class="plan__note">That's only 13.905$ per meal</p>
+            </div>
+            <ul class="plan__features">
+              <li class="icon-item icon-item--check">1 meal everyday</li>
+              <li class="icon-item icon-item--check">Order 24*7</li>
+              <li class="icon-item icon-item--check">Access to newest creations</li>
+              <li class="icon-item icon-item--check">Free delivery</li>
+            </ul>
+            <div class="plan__foot"><a class="btn btn--primary" href="#signup">Sign up</a></div>
+          </article>
+          <article class="plan">
+            <div class="plan__head">
+              <h3 class="plan__name">PRO</h3>
+              <p class="plan__price">$199 <span>/ month</span></p>
+              <p class="plan__note">That's only 10.905$ per meal</p>
+            </div>
+            <ul class="plan__features">
+              <li class="icon-item icon-item--check">1 meal in 10</li>
+              <li class="icon-item icon-item--check">Order 24*7</li>
+              <li class="icon-item icon-item--check">Access to newest creations</li>
+              <li class="icon-item icon-item--check">Free delivery</li>
+            </ul>
+            <div class="plan__foot"><a class="btn btn--ghost" href="#signup">Sign up</a></div>
+          </article>
+          <article class="plan">
+            <div class="plan__head">
+              <h3 class="plan__name">STARTER</h3>
+              <p class="plan__price">19$ <span>/ meal</span></p>
+              <p class="plan__note">&nbsp;</p>
+            </div>
+            <ul class="plan__features">
+              <li class="icon-item icon-item--check">1 meal month</li>
+              <li class="icon-item icon-item--check">Order 24*7</li>
+              <li class="icon-item icon-item--cross"><span class="sr-only">Access to newest creations not included</span>&nbsp;</li>
+              <li class="icon-item icon-item--check">Free delivery</li>
+            </ul>
+            <div class="plan__foot"><a class="btn btn--ghost" href="#signup">Sign up</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 6: Footer -->
+  <footer class="footer">
+    <div class="footer__row container">
+      <ul class="footer__links">
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">iOS App</a></li>
+        <li><a href="#">Android App</a></li>
+      </ul>
+      <ul class="footer__social">
+        <li><a href="#"><img src="assets/facebook.svg" alt="Facebook"></a></li>
+        <li><a href="#"><img src="assets/twitter-gray.svg" alt="Twitter"></a></li>
+        <li><a href="#"><img src="assets/google.svg" alt="Google"></a></li>
+        <li><a href="#"><img src="assets/instagram.svg" alt="Instagram"></a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">Copyright &copy; 2015 by OmniFood. All rights reserved.</p>
+  </footer>
+</body>
+</html>
